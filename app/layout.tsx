@@ -22,10 +22,6 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body className={`font-sans antialiased`}>
-        <header className="flex items-center p-4">
-          <img src="/logo.png" alt="Fashion-Era logo" className="h-10 w-auto mr-3" />
-          <h1 className="text-xl font-semibold">Fashion-Era</h1>
-        </header>
         {children}
         <Analytics />
       </body>
