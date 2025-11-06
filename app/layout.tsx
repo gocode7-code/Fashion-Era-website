@@ -8,9 +8,9 @@ const _geist = Geist({ subsets: ["latin"] })
 const _geistMono = Geist_Mono({ subsets: ["latin"] })
 
 export const metadata: Metadata = {
-  title: "Luxe Jewelry - Premium Handmade Bracelets",
+  title: "Fashion-Era - Premium Handmade Bracelets",
   description: "Discover exquisite handmade bracelets crafted with premium materials. Each piece is a work of art.",
-  generator: "v0.app",
+  generator: "Wev-dev",
 }
 
 export default function RootLayout({
