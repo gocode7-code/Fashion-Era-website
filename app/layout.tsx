@@ -11,7 +11,8 @@ export const metadata: Metadata = {
   title: "Fashion-Era - Premium Handmade Bracelets",
   description: "Discover exquisite handmade bracelets crafted with premium materials. Each piece is a work of art.",
   generator: "Wev-dev",
-  icon: "/logo.png",
+  icons: { icon: "/logo.png",
+  },
 }
 
 export default function RootLayout({
